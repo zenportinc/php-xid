@@ -1,5 +1,5 @@
 {
-  "name": "maxperrimond/php-xid",
+  "name": "zenport/php-xid",
   "description": "Globally Unique ID Generator",
   "type": "library",
   "license": "MIT",
